@@ -11,7 +11,7 @@ class Cat : public Pet {
 public:
   Cat();
   // TO-DO:  Prototype accessor and mutator methods for the new "breed" field
-  string GetBreed();
+  string GetBreed() const;
   void SetBreed(string inbreed);
 
   void PrintInfo() const;
