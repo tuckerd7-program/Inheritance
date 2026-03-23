@@ -15,6 +15,5 @@ void Cat::SetBreed(string inbreed) {
 void Cat::PrintInfo() const {
 	Pet::PrintInfo();
 	// TO-DO:  Finish this print method so that the breed is also printed
-       cout << endl;
        cout << "Breed: " << GetBreed() << endl;	
 }
