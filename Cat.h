@@ -10,13 +10,15 @@ using namespace std;
 class Cat : public Pet {
 public:
   Cat();
-
   // TO-DO:  Prototype accessor and mutator methods for the new "breed" field
+  string GetBreed();
+  void SetBreed(string inbreed);
 
   void PrintInfo() const;
 
 private:
-  // TO-DO: define a new string field for the cat's breed
+  string breed_;  
+// TO-DO: define a new string field for the cat's breed
 };
 
 #endif
